@@ -46,10 +46,10 @@ function error_exit() {
 }
 clear
 header_info
-if command -v pveversion >/dev/null 2>&1; then
-  echo -e "⚠️  Can't Install on Proxmox "
-  exit
-fi
+#if command -v pveversion >/dev/null 2>&1; then
+#  echo -e "⚠️  Can't Install on Proxmox "
+#  exit
+#fi
 if [ -e /etc/alpine-release ]; then
   echo -e "⚠️  Can't Install on Alpine"
   exit
